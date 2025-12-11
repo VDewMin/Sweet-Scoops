@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Sweet Scoops</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Delicious Ice Cream Delivered</string>
+    
+    <!-- Onboarding Screen -->
+    <string name="onboarding_title">Choose your\nFavorite Ice Cream</string>
+    <string name="onboarding_subtitle">Discover the sweetest flavors in town</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome to Sweet Scoops</string>
+    <string name="welcome_subtitle">Discover the most delicious ice cream flavors in town!</string>
+    <string name="welcome_description">From classic favorites to unique creations, we have something for everyone.</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Our Ice Cream Collection</string>
+    <string name="home_subtitle">Choose your favorite flavor</string>
+    
+    <!-- Flavor Names -->
+    <string name="flavor_chocolate">Chocolate Delight</string>
+    <string name="flavor_vanilla">Classic Vanilla</string>
+    <string name="flavor_strawberry">Strawberry Swirl</string>
+    <string name="flavor_mint">Mint Chocolate Chip</string>
+    <string name="flavor_cookies">Cookies &amp; Cream</string>
+    <string name="flavor_butter">Butter Pecan</string>
+    
+    <!-- Flavor Descriptions -->
+    <string name="flavor_chocolate_desc">Rich Belgian chocolate with chocolate chips</string>
+    <string name="flavor_vanilla_desc">Smooth Madagascar vanilla bean</string>
+    <string name="flavor_strawberry_desc">Fresh strawberries with real fruit pieces</string>
+    <string name="flavor_mint_desc">Cool mint with dark chocolate chips</string>
+    <string name="flavor_cookies_desc">Vanilla with crushed chocolate cookies</string>
+    <string name="flavor_butter_desc">Buttery vanilla with roasted pecans</string>
+    
+    <!-- Details Screen -->
+    <string name="details_title">Ice Cream Details</string>
+    <string name="details_price">$4.99</string>
+    <string name="details_rating">4.8 ★</string>
+    <string name="details_calories">180 calories per scoop</string>
+    <string name="order_now">Order Now</string>
+    
+    <!-- Order Screen -->
+    <string name="order_title">Place Your Order</string>
+    <string name="order_subtitle">We\'ll deliver it to you!</string>
+    <string name="name_hint">Enter your full name</string>
+    <string name="phone_hint">Enter your phone number</string>
+    <string name="address_hint">Enter your delivery address</string>
+    <string name="quantity_label">Quantity:</string>
+    <string name="quantity_1">1 Scoop</string>
+    <string name="quantity_2">2 Scoops</string>
+    <string name="quantity_3">3 Scoops</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="total_label">Total: Rs. 400.00</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback status bar height for spacer views to avoid using private Android dims -->
+    <dimen name="status_bar_height">24dp</dimen>
+</resources>
+

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color (60%) - Soft Pastel Pink -->
+    <color name="primaryColor">#F8BBD9</color>
+    
+    <!-- Secondary Color (30%) - Creamy White -->
+    <color name="secondaryColor">#FFF8E1</color>
+    
+    <!-- Accent Color (10%) - Light Blue -->
+    <color name="accentColor">#B3E5FC</color>
+    
+    <!-- Additional Colors -->
+    <color name="softYellow">#FFF9C4</color>
+    <color name="softPink">#FCE4EC</color>
+    <color name="softBlue">#E3F2FD</color>
+    <color name="softGreen">#E8F5E8</color>
+    <color name="softOrange">#FFE0B2</color>
+    
+    <!-- Text Colors -->
+    <color name="textDark">#424242</color>
+    <color name="textMedium">#757575</color>
+    <color name="textLight">#FFFFFF</color>
+    
+    <!-- UI Element Colors -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="shadowColor">#20000000</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="buttonPressed">#E1BEE7</color>
+
+</resources>
